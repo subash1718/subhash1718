@@ -9,3 +9,40 @@ Angular Developer (2+ Years)
 Learning Kubernetes, Helm, ArgoCD
 MSc Software Design (Cloud Native Computing)
 Interested in Platform Engineering and DevOps
+Tech Stack
+
+AWS
+
+Docker
+
+Kubernetes
+
+Terraform
+
+Ansible
+
+Jenkins
+
+GitHub Actions
+
+Linux
+
+Spring Boot
+
+Java
+
+Angular
+
+MongoDB
+
+MySQL
+
+Certifications
+
+AWS SysOps Administrator
+
+AWS Cloud Practitioner
+
+Featured Projects
+
+Auto Deploy Platform
